@@ -2,7 +2,7 @@
 
 A locked-protocol benchmark of clinical toxicity prediction on ClinTox.
 
-Jace E. Roman, Temple University — jace.roman@temple.edu
+**Research author and project lead:** Jace E. Roman, Temple University ([jace.roman@temple.edu](mailto:jace.roman@temple.edu))
 
 Research page: [qevora.dev/drug-discovery](https://qevora.dev/drug-discovery/)
 
