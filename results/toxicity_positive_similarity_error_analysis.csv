@@ -1,0 +1,21 @@
+Validation,Detection,max_train_similarity
+Random,False Negative,0.20754716981132076
+Random,False Negative,0.24444444444444444
+Random,False Negative,0.7037037037037037
+Random,Correctly Detected,0.5362318840579711
+Random,Correctly Detected,0.9702970297029703
+Random,False Negative,0.24096385542168675
+Random,False Negative,0.42857142857142855
+Random,False Negative,0.6666666666666666
+Random,Correctly Detected,0.3108108108108108
+Random,Correctly Detected,0.2403846153846154
+Scaffold,False Negative,0.5121951219512195
+Scaffold,Correctly Detected,0.4457831325301205
+Scaffold,False Negative,0.20930232558139536
+Scaffold,False Negative,0.29850746268656714
+Scaffold,False Negative,0.3402777777777778
+Scaffold,False Negative,0.5294117647058824
+Scaffold,Correctly Detected,0.652542372881356
+Scaffold,Correctly Detected,0.6363636363636364
+Scaffold,Correctly Detected,0.23232323232323232
+Scaffold,Correctly Detected,0.25882352941176473

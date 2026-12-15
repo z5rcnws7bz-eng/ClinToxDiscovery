@@ -1,0 +1,7 @@
+Figure,File,Role,Section
+Figure 1,publication_dataset_cleaning_sensitivity.png,Effect of conflicting-label removal,Dataset quality
+Figure 2,publication_chirality_sensitivity.png,Effect of stereochemical fingerprint encoding,Molecular representation
+Figure 3,final_model_comparison_auprc.png,Development-stage architecture comparison,Model comparison
+Figure 6,gine_locked_seed_variance.png,Locked GINE reruns versus the value originally reported,Reproducibility
+Figure 4,development_vs_locked_test_auprc.png,Development versus untouched-test generalization,Generalization
+Figure 5,locked_test_auprc_with_bootstrap_ci.png,Final locked-test AUPRC with bootstrap uncertainty,Final evaluation

@@ -1,0 +1,5 @@
+,smiles,CT_TOX,FDA_APPROVED,exclusion_reason
+7,[NH4][Pt]([NH4])(Cl)Cl,0,1,RDKit parsing/sanitization failure
+302,c1ccc(cc1)n2c(=O)c(c(=O)n2c3ccccc3)CCS(=O)c4ccccc4,0,1,RDKit parsing/sanitization failure
+1219,CCCCc1c(=O)n(n(c1=O)c2ccc(cc2)O)c3ccccc3,0,1,RDKit parsing/sanitization failure
+1220,CCCCc1c(=O)n(n(c1=O)c2ccccc2)c3ccccc3,0,1,RDKit parsing/sanitization failure

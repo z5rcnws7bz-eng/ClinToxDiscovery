@@ -1,0 +1,9 @@
+{
+  "source_url": "https://files.rcsb.org/download/5VA2-assembly1.cif",
+  "pdb_entry": "5VA2",
+  "representation": "cartoon ribbons; colors distinguish four subunits",
+  "use": "context for proposed future work only; no protein inputs used in ClinTox modeling",
+  "coordinate_sha256": "5be62ea4d6f5ae920c434767f667f0e9e9e64a18b31c425ac58c5cf96b22362f",
+  "renderer": "3Dmol.js, WebGL; see paper/render_herg_ribbon.cjs",
+  "citation": "Wang W and MacKinnon R. Cell (2017), doi:10.1016/j.cell.2017.03.048"
+}

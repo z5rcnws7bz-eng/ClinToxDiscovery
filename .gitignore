@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# Scratch
+*.tmp
+*.bak
+
+# generated manuscript outputs - rebuild with paper/convert_manuscript.py
+paper/.manuscript_clean.md

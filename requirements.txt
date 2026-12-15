@@ -1,0 +1,20 @@
+# Environment that produced the results in results/ and figures/.
+# Captured 2026-11-23 from the `clintox` conda env (Python 3.11.16, macOS arm64).
+#
+# NOTE ON DETERMINISM: GNN results are bit-reproducible on CPU only.
+# The PyTorch MPS backend is NOT deterministic for this model - the same
+# seed gave locked-test AUPRC from 0.070 to 0.592 across repeats. Run
+# src/multiseed_gine_locked.py on CPU for reproducible numbers.
+
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+xgboost==3.4.2
+rdkit==2026.3.6
+torch==2.13.0
+torch-geometric==2.8.0.post1
+matplotlib==3.11.2
+reportlab==5.0.1
+jupyterlab==4.6.4
+ipykernel==7.4.0

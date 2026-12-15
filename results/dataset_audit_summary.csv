@@ -1,0 +1,10 @@
+Characteristic,Value
+Raw records,1484
+RDKit-valid records,1480
+RDKit-invalid records,4
+Unique canonical structures,1461
+Duplicated canonical structures,19
+Canonical structures with conflicting labels,19
+Unique non-empty Murcko scaffolds,783
+Empty-scaffold molecules,129
+Singleton non-empty scaffolds,600

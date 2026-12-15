@@ -1,0 +1,385 @@
+TY  - JOUR
+DO  - 10.1039/c7sc02664a
+UR  - http://dx.doi.org/10.1039/c7sc02664a
+TI  - MoleculeNet: a benchmark for molecular machine learning
+T2  - Chemical Science
+AU  - Wu, Zhenqin
+AU  - Ramsundar, Bharath
+AU  - Feinberg, Evan N.
+AU  - Gomes, Joseph
+AU  - Geniesse, Caleb
+AU  - Pappu, Aneesh S.
+AU  - Leswing, Karl
+AU  - Pande, Vijay
+PY  - 2018
+PB  - Royal Society of Chemistry (RSC)
+SP  - 513-530
+IS  - 2
+VL  - 9
+SN  - 2041-6520
+SN  - 2041-6539
+ER  - 
+
+TY  - JOUR
+DO  - 10.1016/j.chembiol.2016.07.023
+UR  - http://dx.doi.org/10.1016/j.chembiol.2016.07.023
+TI  - A Data-Driven Approach to Predicting Successes and Failures of Clinical Trials
+T2  - Cell Chemical Biology
+AU  - Gayvert, Kaitlyn M.
+AU  - Madhukar, Neel S.
+AU  - Elemento, Olivier
+PY  - 2016
+DA  - 2016/10
+PB  - Elsevier BV
+SP  - 1294-1301
+IS  - 10
+VL  - 23
+SN  - 2451-9456
+ER  - 
+
+TY  - JOUR
+DO  - 10.1021/ci100050t
+UR  - http://dx.doi.org/10.1021/ci100050t
+TI  - Extended-Connectivity Fingerprints
+T2  - Journal of Chemical Information and Modeling
+AU  - Rogers, David
+AU  - Hahn, Mathew
+PY  - 2010
+DA  - 2010/04/28
+PB  - American Chemical Society (ACS)
+SP  - 742-754
+IS  - 5
+VL  - 50
+SN  - 1549-9596
+SN  - 1549-960X
+ER  - 
+
+TY  - JOUR
+DO  - 10.1021/jm9602928
+UR  - http://dx.doi.org/10.1021/jm9602928
+TI  - The Properties of Known Drugs. 1. Molecular Frameworks
+T2  - Journal of Medicinal Chemistry
+AU  - Bemis, Guy W.
+AU  - Murcko, Mark A.
+PY  - 1996
+DA  - 1996/01/01
+PB  - American Chemical Society (ACS)
+SP  - 2887-2893
+IS  - 15
+VL  - 39
+SN  - 0022-2623
+SN  - 1520-4804
+ER  - 
+
+TY  - JOUR
+DO  - 10.1021/acs.jcim.7b00403
+UR  - http://dx.doi.org/10.1021/acs.jcim.7b00403
+TI  - Most Ligand-Based Classification Benchmarks Reward Memorization Rather than Generalization
+T2  - Journal of Chemical Information and Modeling
+AU  - Wallach, Izhar
+AU  - Heifets, Abraham
+PY  - 2018
+DA  - 2018/04/26
+PB  - American Chemical Society (ACS)
+SP  - 916-932
+IS  - 5
+VL  - 58
+SN  - 1549-9596
+SN  - 1549-960X
+ER  - 
+
+TY  - JOUR
+DO  - 10.1021/ci400084k
+UR  - http://dx.doi.org/10.1021/ci400084k
+TI  - Time-Split Cross-Validation as a Method for Estimating the Goodness of Prospective Prediction.
+T2  - Journal of Chemical Information and Modeling
+AU  - Sheridan, Robert P.
+PY  - 2013
+DA  - 2013/04/05
+PB  - American Chemical Society (ACS)
+SP  - 783-790
+IS  - 4
+VL  - 53
+SN  - 1549-9596
+SN  - 1549-960X
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1145/1143844.1143874
+UR  - http://dx.doi.org/10.1145/1143844.1143874
+TI  - The relationship between Precision-Recall and ROC curves
+T2  - Proceedings of the 23rd international conference on Machine learning  - ICML '06
+AU  - Davis, Jesse
+AU  - Goadrich, Mark
+PY  - 2006
+PB  - ACM Press
+SP  - 233-240
+ER  - 
+
+TY  - JOUR
+DO  - 10.1371/journal.pone.0118432
+UR  - http://dx.doi.org/10.1371/journal.pone.0118432
+TI  - The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets
+T2  - PLOS ONE
+AU  - Saito, Takaya
+AU  - Rehmsmeier, Marc
+PY  - 2015
+DA  - 2015/03/04
+PB  - Public Library of Science (PLoS)
+SP  - e0118432
+IS  - 3
+VL  - 10
+SN  - 1932-6203
+ER  - 
+
+TY  - JOUR
+DO  - 10.1021/ci100176x
+UR  - http://dx.doi.org/10.1021/ci100176x
+TI  - Trust, But Verify: On the Importance of Chemical Structure Curation in Cheminformatics and QSAR Modeling Research
+T2  - Journal of Chemical Information and Modeling
+AU  - Fourches, Denis
+AU  - Muratov, Eugene
+AU  - Tropsha, Alexander
+PY  - 2010
+DA  - 2010/06/24
+PB  - American Chemical Society (ACS)
+SP  - 1189-1204
+IS  - 7
+VL  - 50
+SN  - 1549-9596
+SN  - 1549-960X
+ER  - 
+
+TY  - JOUR
+DO  - 10.1038/nrd4609
+UR  - http://dx.doi.org/10.1038/nrd4609
+TI  - An analysis of the attrition of drug candidates from four major pharmaceutical companies
+T2  - Nature Reviews Drug Discovery
+AU  - Waring, Michael J.
+AU  - Arrowsmith, John
+AU  - Leach, Andrew R.
+AU  - Leeson, Paul D.
+AU  - Mandrell, Sam
+AU  - Owen, Robert M.
+AU  - Pairaudeau, Garry
+AU  - Pennie, William D.
+AU  - Pickett, Stephen D.
+AU  - Wang, Jibo
+AU  - Wallace, Owen
+AU  - Weir, Alex
+PY  - 2015
+DA  - 2015/06/19
+PB  - Springer Science and Business Media LLC
+SP  - 475-486
+IS  - 7
+VL  - 14
+SN  - 1474-1776
+SN  - 1474-1784
+ER  - 
+
+TY  - JOUR
+DO  - 10.1038/nrd.2016.184
+UR  - http://dx.doi.org/10.1038/nrd.2016.184
+TI  - Phase II and phase III failures: 2013–2015
+T2  - Nature Reviews Drug Discovery
+AU  - Harrison, Richard K.
+PY  - 2016
+DA  - 2016/11/04
+PB  - Springer Science and Business Media LLC
+SP  - 817-818
+IS  - 12
+VL  - 15
+SN  - 1474-1776
+SN  - 1474-1784
+ER  - 
+
+TY  - JOUR
+DO  - 10.1002/wcms.1240
+UR  - http://dx.doi.org/10.1002/wcms.1240
+TI  - <i>In silico</i>
+                    toxicology: computational methods for the prediction of chemical toxicity
+T2  - WIREs Computational Molecular Science
+AU  - Raies, Arwa B.
+AU  - Bajic, Vladimir B.
+PY  - 2016
+DA  - 2016/01/06
+PB  - Wiley
+SP  - 147-172
+IS  - 2
+VL  - 6
+SN  - 1759-0876
+SN  - 1759-0884
+N1  - Title as supplied by the publisher contains HTML markup (<i>In silico</i>); clean it after import.
+ER  - 
+
+TY  - JOUR
+DO  - 10.1136/bmj.q902
+UR  - http://dx.doi.org/10.1136/bmj.q902
+TI  - TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods
+T2  - BMJ
+PY  - 2024
+DA  - 2024/04/18
+PB  - BMJ
+SP  - q902
+SN  - 1756-1833
+N1  - PUBLISHER RECORD INCOMPLETE: the registrar record for this DOI carries NO AUTHOR LIST (title and journal are present). Add the authors from the published paper before citing. Volume 385 is also absent from the record.
+ER  - 
+
+TY  - JOUR
+DO  - 10.1136/bmj-2024-082505
+UR  - http://dx.doi.org/10.1136/bmj-2024-082505
+TI  - PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods
+T2  - BMJ
+AU  - Moons, Karel G M
+AU  - Damen, Johanna A A
+AU  - Kaul, Tabea
+AU  - Hooft, Lotty
+AU  - Andaur Navarro, Constanza
+AU  - Dhiman, Paula
+AU  - Beam, Andrew L
+AU  - Van Calster, Ben
+AU  - Celi, Leo Anthony
+AU  - Denaxas, Spiros
+AU  - Denniston, Alastair K
+AU  - Ghassemi, Marzyeh
+AU  - Heinze, Georg
+AU  - Kengne, André Pascal
+AU  - Maier-Hein, Lena
+AU  - Liu, Xiaoxuan
+AU  - Logullo, Patricia
+AU  - McCradden, Melissa D
+AU  - Liu, Nan
+AU  - Oakden-Rayner, Lauren
+AU  - Singh, Karandeep
+AU  - Ting, Daniel S
+AU  - Wynants, Laure
+AU  - Yang, Bada
+AU  - Reitsma, Johannes B
+AU  - Riley, Richard D
+AU  - Collins, Gary S
+AU  - van Smeden, Maarten
+PY  - 2025
+DA  - 2025/03/24
+PB  - BMJ
+SP  - e082505
+VL  - 388
+SN  - 1756-1833
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1145/2939672.2939785
+UR  - http://dx.doi.org/10.1145/2939672.2939785
+TI  - XGBoost
+T2  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+AU  - Chen, Tianqi
+AU  - Guestrin, Carlos
+PY  - 2016
+DA  - 2016/08/13
+PB  - ACM
+SP  - 785-794
+ER  - 
+
+TY  - JOUR
+DO  - 10.1016/j.cell.2017.03.048
+UR  - http://dx.doi.org/10.1016/j.cell.2017.03.048
+TI  - Cryo-EM Structure of the Open Human Ether-à-go-go -Related K + Channel hERG
+T2  - Cell
+AU  - Wang, Weiwei
+AU  - MacKinnon, Roderick
+PY  - 2017
+DA  - 2017/04
+PB  - Elsevier BV
+SP  - 422-430.e10
+IS  - 3
+VL  - 169
+SN  - 0092-8674
+ER  - 
+
+TY  - CONF
+AU  - Errica, Federico
+AU  - Podda, Marco
+AU  - Bacciu, Davide
+AU  - Micheli, Alessio
+TI  - A Fair Comparison of Graph Neural Networks for Graph Classification
+PY  - 2019
+T2  - International Conference on Learning Representations (ICLR) 2020
+UR  - https://arxiv.org/abs/1912.09893
+AN  - arXiv:1912.09893
+ER  - 
+
+TY  - CONF
+AU  - Shchur, Oleksandr
+AU  - Mumme, Maximilian
+AU  - Bojchevski, Aleksandar
+AU  - Günnemann, Stephan
+TI  - Pitfalls of Graph Neural Network Evaluation
+PY  - 2018
+T2  - Relational Representation Learning Workshop, NeurIPS 2018
+UR  - https://arxiv.org/abs/1811.05868
+AN  - arXiv:1811.05868
+ER  - 
+
+TY  - CONF
+AU  - Xu, Keyulu
+AU  - Hu, Weihua
+AU  - Leskovec, Jure
+AU  - Jegelka, Stefanie
+TI  - How Powerful are Graph Neural Networks?
+PY  - 2018
+T2  - International Conference on Learning Representations (ICLR) 2019
+UR  - https://arxiv.org/abs/1810.00826
+AN  - arXiv:1810.00826
+ER  - 
+
+TY  - CONF
+AU  - Hu, Weihua
+AU  - Liu, Bowen
+AU  - Gomes, Joseph
+AU  - Zitnik, Marinka
+AU  - Liang, Percy
+AU  - Pande, Vijay
+AU  - Leskovec, Jure
+TI  - Strategies for Pre-training Graph Neural Networks
+PY  - 2019
+T2  - International Conference on Learning Representations (ICLR) 2020
+UR  - https://arxiv.org/abs/1905.12265
+AN  - arXiv:1905.12265
+ER  - 
+
+TY  - CONF
+AU  - Fey, Matthias
+AU  - Lenssen, Jan Eric
+TI  - Fast Graph Representation Learning with PyTorch Geometric
+PY  - 2019
+T2  - ICLR Workshop on Representation Learning on Graphs and Manifolds 2019
+UR  - https://arxiv.org/abs/1903.02428
+AN  - arXiv:1903.02428
+ER  - 
+
+TY  - JOUR
+AU  - Pedregosa, Fabian
+AU  - Varoquaux, Gaël
+AU  - Gramfort, Alexandre
+AU  - Michel, Vincent
+AU  - Thirion, Bertrand
+AU  - Grisel, Olivier
+AU  - Blondel, Mathieu
+AU  - Müller, Andreas
+AU  - Nothman, Joel
+AU  - Louppe, Gilles
+AU  - Prettenhofer, Peter
+AU  - Weiss, Ron
+AU  - Dubourg, Vincent
+AU  - Vanderplas, Jake
+AU  - Passos, Alexandre
+AU  - Cournapeau, David
+AU  - Brucher, Matthieu
+AU  - Perrot, Matthieu
+AU  - Duchesnay, Édouard
+TI  - Scikit-learn: Machine Learning in Python
+PY  - 2012
+T2  - Journal of Machine Learning Research 12 (2011) 2825-2830
+UR  - https://arxiv.org/abs/1201.0490
+AN  - arXiv:1201.0490
+ER  - 
+

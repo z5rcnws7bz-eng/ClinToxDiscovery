@@ -1,0 +1,3 @@
+Detection,MW,LogP,TPSA,HBD,HBA,Rotatable_Bonds
+False Negative,524.705,1.814,147.774,4.0,8.8,7.4
+True Positive,663.819,2.628,184.988,4.0,10.2,8.4
