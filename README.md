@@ -1,6 +1,6 @@
 # Does molecular machine learning generalize to new chemistry?
 
-A locked-protocol benchmark of clinical toxicity prediction on ClinTox.
+A retrospective benchmark study of molecular toxicity prediction on ClinTox.
 
 **Research author and project lead:** Jace E. Roman, Temple University ([jace.roman@temple.edu](mailto:jace.roman@temple.edu))
 
@@ -18,8 +18,8 @@ the training and the evaluation set, so a model can score well by recognising
 chemistry it has already seen. Drug discovery asks the opposite question: how
 does a model behave on a scaffold nobody has tested yet?
 
-This study measures that gap directly, under a protocol fixed before any
-held-out data were examined, on the ClinTox CT_TOX endpoint.
+This study compares random and scaffold-grouped validation on the ClinTox
+CT_TOX endpoint.
 
 **It predicts a benchmark endpoint. It does not predict whether a drug is
 safe.** No external, prospective or experimental validation has been performed.
@@ -28,11 +28,12 @@ safe.** No external, prospective or experimental validation has been performed.
 
 ## What the study found
 
-**Data curation mattered more than model architecture.** An audit found 19
-duplicated canonical structures in ClinTox, every one of which carried
-contradictory toxicity labels. Removing the 38 affected records raised mean
-AUPRC by 0.081 under random validation and 0.035 under scaffold validation —
-more than the gap between any two model families tested.
+**Data curation changed benchmark scores.** An audit found 19 duplicate
+canonical structures with conflicting toxicity labels. After removing their
+38 records, mean average precision was 0.081 higher under random validation
+and 0.035 higher under scaffold validation. The random-split difference
+exceeded the spread across classical models. This comparison also changed
+which molecules were evaluated.
 
 **Stereochemistry mattered most where chemistry was least familiar.**
 Chirality-aware fingerprints improved AUPRC by 0.018 under random validation
@@ -44,20 +45,20 @@ by at most 0.007 between random and scaffold validation — once in favour of th
 harder split — while AUPRC fell every time. On an endpoint with 6.45%
 prevalence, reporting AUROC alone would have hidden the effect entirely.
 
-**On the locked held-out partitions**, chirality-aware XGBoost reached AUPRC
-0.523 (random) and 0.392 (scaffold), 7.6 and 5.6 times the base rate. Useful
-for triage; nowhere near sufficient for a safety decision. At the operating
-threshold the model still misses half the toxic compounds (sensitivity
-0.40–0.50, specificity ~0.96).
+**On the saved internal evaluation partitions**, chirality-aware XGBoost
+reached average precision of 0.523 (random) and 0.392 (scaffold). Earlier
+development analyses included those molecules. At a threshold of 0.50,
+sensitivity was 0.40 and 0.60 respectively, and Brier scores were slightly
+worse than the retrospective prevalence baseline.
 
-**The graph neural network's locked result did not replicate.** See below. This
-is a finding of the project, not a footnote to it.
+**Graph neural network scores varied across repeats.** The reruns below
+show the variation across CPU training seeds and fixed-seed MPS runs.
 
 ---
 
 ## The replication failure, stated plainly
 
-The locked GINE result originally reported (random AUPRC 0.064, scaffold 0.150)
+The GINE result originally reported (random AUPRC 0.064, scaffold 0.150)
 is not reproducible. Rerunning the identical protocol — same frozen partitions,
 same architecture, same hyperparameters, same fixed epoch counts — and varying
 only the seed gives, over 21 runs on CPU:
@@ -67,18 +68,17 @@ only the seed gives, over 21 runs on CPU:
 | Random | 0.064 | 0.365 (0.135) | 0.140–0.632 |
 | Scaffold | 0.150 | 0.267 (0.110) | 0.097–0.479 |
 
-The cause is the compute backend, not the seed. This pipeline is
-bit-reproducible on CPU. On the PyTorch MPS backend, which the original run
-used, it is not: holding the seed fixed at 42, ten repeats spanned AUPRC
-0.070–0.592 on the random partition.
+Recorded fixed-seed CPU runs gave identical results. On the PyTorch MPS
+backend, ten runs with the seed fixed at 42 spanned average precision of
+0.070–0.592 on the random partition. The original run's exact cause remains
+unresolved.
 
 Consequences:
 
 - The claim that fingerprints outperform graph networks on this benchmark is
   **withdrawn**. XGBoost leads on point estimates, but with this much training
   variance and ten positives per partition the ordering is not established.
-- The locked GINE result is now reported as a mean and spread over seeds, never
-  as a single run.
+- The GINE reruns are reported as a mean and spread across seeds.
 - **Every classical result is unaffected.** Logistic regression, random forest
   and XGBoost are deterministic here and reproduce exactly.
 - The original outputs are preserved unchanged in
@@ -123,8 +123,9 @@ a largest fragment.
   evaluations per model; nested cross-validation for the GNN. Acyclic molecules
   each receive a unique group ID rather than being pooled into one artificial
   scaffold family.
-- **Locked test.** Partitions frozen before model development, never used for
-  selection or tuning, evaluated once.
+- **Internal evaluation.** The final fits excluded the molecules in each
+  saved evaluation partition. Those molecules appeared in earlier
+  development analyses, so the results are internal estimates.
 - **Metrics.** AUROC and AUPRC, with AUPRC emphasised given the imbalance; plus
   calibration (Brier skill score), bootstrap intervals, and for the GNN the
   across-seed spread.
@@ -140,7 +141,7 @@ as methodological guides.
 data/raw, data/processed    datasets, before and after curation
 notebooks/                  01-15, the analysis pipeline, run in order
 src/                        standalone scripts (multi-seed GNN reruns)
-results/                    result tables and locked split assignments
+results/                    result tables and saved split assignments
 results/archive_original_mps_run/   superseded outputs, kept for provenance
 figures/                    study figures
 poster/                     poster PDF and the script that builds it
@@ -151,7 +152,7 @@ research_log.md             dated decision record
 
 Notebooks run in numerical order: audit, standardization, features, the four
 model families, similarity, calibration, error analysis, sensitivity analyses,
-the locked test, then synthesis.
+the saved-partition evaluation, then synthesis.
 
 ---
 
@@ -191,7 +192,7 @@ python poster/build_poster.py
 
 Complete: the data audit, the full modelling pipeline, all four architectures,
 repeated and nested validation, similarity, calibration, error and sensitivity
-analyses, the locked held-out evaluation, the multi-seed reproducibility
+analyses, the saved-partition evaluation, the multi-seed reproducibility
 analysis, and the symposium poster.
 
 Symposium poster dimensions are an assumption (48 x 36 inches landscape,
@@ -203,9 +204,8 @@ symposium's requirements.
 ## Limitations
 
 One small retrospective public benchmark with demonstrably noisy labels. Ten
-positive molecules in each locked test partition, so every interval is wide and
-no two locked-test numbers can be confidently ranked. Sensitivity of 0.40–0.50
-at the operating threshold. No external dataset, no prospective validation, no
+positive molecules in each saved evaluation partition, so performance
+comparisons are uncertain. No external dataset, no prospective validation, no
 wet-lab validation. Results characterise the ClinTox CT_TOX endpoint and
 support no claim about clinical drug safety.
 
