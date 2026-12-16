@@ -1,5 +1,7 @@
 # Does molecular machine learning generalize to new chemistry?
 
+> **Primary repository:** This project has been merged into [Ai-Drug-Discovery-ClinTox](https://github.com/z5rcnws7bz-eng/Ai-Drug-Discovery-ClinTox). See the primary repository for research code, data, and the [revised manuscript](https://github.com/z5rcnws7bz-eng/Ai-Drug-Discovery-ClinTox/blob/main/paper/ClinTox_Reliability_Manuscript.pdf).
+
 A retrospective benchmark study of molecular toxicity prediction on ClinTox.
 
 **Research author and project lead:** Jace E. Roman, Temple University ([jace.roman@temple.edu](mailto:jace.roman@temple.edu))
